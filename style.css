@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    padding: 40px;
+    margin: 0;
+}
+
+/* Título */
+
+h1 {
+    text-align: center;
+    color: #f1f5f9;
+    margin-bottom: 25px;
+}
+
+/* Formulário */
+
+.form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    width: 45%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Botões */
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #38bdf8;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #0ea5e9;
+}
+
+/* Lista */
+
+.listcss {
+    display: flex;
+    justify-content: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+    width: 600px;
+}
+
+/* Item da lista */
+
+li {
+    background: #f8fafc;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Texto da tarefa */
+
+li span {
+    flex: 1;
+}
+
+/* Tarefa concluída */
+
+.completed {
+    text-decoration: line-through;
+    color: #64748b;
+}
+
+/* Botão excluir */
+
+li button:last-child {
+    background-color: #ef4444;
+}
+
+li button:last-child:hover {
+    background-color: #dc2626;
+}
